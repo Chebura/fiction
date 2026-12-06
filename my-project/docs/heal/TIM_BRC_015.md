@@ -2,7 +2,7 @@
 
 **Глава 7. Слёзы Святой Евлалии**
 
-<img src="./Images/TIM_BRC_015.png" alt="Chapter 7" style="width: 500px;"/>
+<img src="./Images/TIM_BRC_016_6.png" alt="Chapter 7" style="width: 500px;"/>
 
 *\- Неожиданный приезд \- Много работы \- Фиеста майор \- День рождения \- Рандеву \- Доброе утро! \-*
 
